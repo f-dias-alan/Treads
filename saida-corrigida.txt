@@ -1,0 +1,18 @@
+matrícula 20241094040036 · conferência FCD9 · execução 2026-12-17 20:51:48 · host 9016ad796fa2 · pid 6047 · CPUs 16
+
+6 threads; cada uma soma 3 em global (começa em 0) e em local (começa em id*100).
+  main     | PID 6047  TID 6047 | &global 0x62a5d75d70c8
+  thread 0 | PID 6047  TID 6049 | &global 0x62a5d75d70c8 =   3 | &local 0x7ee6a6f3be94 =    3
+  thread 1 | PID 6047  TID 6050 | &global 0x62a5d75d70c8 =   6 | &local 0x7ee6a673ae94 =  103
+  thread 2 | PID 6047  TID 6051 | &global 0x62a5d75d70c8 =   9 | &local 0x7ee6a5f39e94 =  203
+  thread 3 | PID 6047  TID 6052 | &global 0x62a5d75d70c8 =  12 | &local 0x7ee6a5738e94 =  303
+  thread 4 | PID 6047  TID 6053 | &global 0x62a5d75d70c8 =  15 | &local 0x7ee6a4f37e94 =  403
+  thread 5 | PID 6047  TID 6054 | &global 0x62a5d75d70c8 =  18 | &local 0x7ee6a4736e94 =  503
+  main     | todas terminaram. global = 18
+  threads que rodaram com cada id:  id 0: 1  id 1: 1  id 2: 1  id 3: 1  id 4: 1  id 5: 1
+matrícula 20241094040036 · conferência FCD9 · execução 2026-12-17 20:51:49 · host 9016ad796fa2 · pid 6055 · CPUs 16
+
+Soma de i % 1000 para i = 0 .. 379999999 (380 milhões de elementos)
+  1 thread  : soma = 189810000000   tempo =   590.1 ms
+  4 threads : soma = 189810000000   tempo =   223.9 ms
+  aceleração (tempo com 1 / tempo com 4) = 2.64   |   CPUs usáveis: 16

@@ -1,0 +1,24 @@
+matrícula 20241094040036 · conferência FCD9 · execução 2026-12-17 20:51:45 · host 9016ad796fa2 · pid 31 · CPUs 16
+
+6 threads; cada uma soma 3 em global (começa em 0) e em local (começa em id*100).
+  main     | PID 31  TID 31 | &global 0x5f90979640c8
+  thread 6 | PID 31  TID 36 | &global 0x5f90979640c8 =   3 | &local 0x7249d68d1e94 =  603
+  thread 6 | PID 31  TID 33 | &global 0x5f90979640c8 =   6 | &local 0x7249d80d4e94 =  603
+  thread 6 | PID 31  TID 35 | &global 0x5f90979640c8 =  12 | &local 0x7249d70d2e94 =  603
+  thread 6 | PID 31  TID 34 | &global 0x5f90979640c8 =   9 | &local 0x7249d78d3e94 =  603
+  thread 6 | PID 31  TID 38 | &global 0x5f90979640c8 =  15 | &local 0x7249d58cfe94 =  603
+  thread 6 | PID 31  TID 37 | &global 0x5f90979640c8 =  18 | &local 0x7249d60d0e94 =  603
+  main     | todas terminaram. global = 18
+  threads que rodaram com cada id:  id 6: 6
+matrícula 20241094040036 · conferência FCD9 · execução 2026-12-17 20:51:46 · host 9016ad796fa2 · pid 39 · CPUs 16
+
+3000 criações de cada; memória extra escrita: 0 MiB
+  processo (fork + waitpid)        :   1647.6 ms no total |   549.2 us por criação
+  thread   (pthread_create + join) :    546.6 ms no total |   182.2 us por criação
+  processo / thread = 3.0 vezes
+matrícula 20241094040036 · conferência FCD9 · execução 2026-12-17 20:51:48 · host 9016ad796fa2 · pid 6040 · CPUs 16
+
+Soma de i % 1000 para i = 0 .. 379999999 (380 milhões de elementos)
+  1 thread  : soma = 0   tempo =     0.2 ms
+  4 threads : soma = 0   tempo =     0.6 ms
+  aceleração (tempo com 1 / tempo com 4) = 0.29   |   CPUs usáveis: 16
